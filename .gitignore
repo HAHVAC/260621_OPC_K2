@@ -1,0 +1,66 @@
+# === API keys / secrets ===
+.env
+.env.*
+*.key
+*.pem
+secrets.yaml
+secrets.json
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+pip-wheel-metadata/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+htmlcov/
+.coverage
+*.cover
+.hypothesis/
+
+# === Obsidian ===
+**/.obsidian/workspace.json
+**/.obsidian/workspace-mobile.json
+**/.obsidian/cache
+**/.obsidian/plugins/*/data.json
+
+# === Node / JS ===
+node_modules/
+.npm/
+*.lock
+
+# === Windows ===
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+*.tmp
+
+# === VSCode ===
+.vscode/settings.json
+.vscode/launch.json
+
+# === macOS ===
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# === Logs / temps ===
+*.log
+*.bak
+*.swp
+*.swo
+~$*
+
+# === Output files (sinh bởi AI agent) ===
+**/03-Outputs/**/*.docx
+**/03-Outputs/**/*.xlsx
